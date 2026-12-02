@@ -1,0 +1,17 @@
+{
+  "name": "말씀으로 배우는 기독교 영어",
+  "short_name": "말씀영어",
+  "description": "하루 한 구절, 30일 동안 영어 성경과 함께 배우는 무료 기독교 영어 교재",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fcfbf8",
+  "theme_color": "#3b1d22",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
